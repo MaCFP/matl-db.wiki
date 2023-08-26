@@ -1,4 +1,4 @@
-In preparation for the MaCFP-3 Workshop to be held on October 22, 2023 in Tsukuba Japan, the MaCFP Condenssed Phased Subgroup Organized a pyrolysis model validation exercise to recommend a material property set for use in MaCFP-3 fire growth simulations. This recommended material property set is identified based on its ability to most closely reproduce validation experiments of the [NIST-Gasification dataset](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data).
+In preparation for the MaCFP-3 Workshop to be held on October 22, 2023 in Tsukuba Japan, the MaCFP Condensed Phased Subgroup Organized a pyrolysis model validation exercise to recommend a material property set for use in MaCFP-3 fire growth simulations. This recommended material property set is identified based on its ability to most closely reproduce validation experiments of the [NIST-Gasification dataset](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data).
 
 ***
 
