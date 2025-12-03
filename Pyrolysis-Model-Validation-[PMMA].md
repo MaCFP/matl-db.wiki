@@ -2,7 +2,7 @@ A pyrolysis model validation exercise has been identified to validate the accura
 
 
 ### Recommended material property sets
-In June 2023, the UMD Pyrolysis model (material properties defined in MaCFP\_PMMA\_2021\UMD.json) was identified as the one that most closely reproduces validation experiments of the [NIST-Gasification dataset](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data). Provide further details in Table below; for each material property
+In June 2023, the UMD Pyrolysis model (material properties defined in MaCFP\_PMMA\_2021\UMD.json) was identified as the one that most closely reproduces validation experiments of the [NIST-Gasification dataset](https://github.com/MaCFP/matl-db/tree/master/PMMA/Validation_Data). 
 
 ### MaCFP-3 Pyrolysis Model Validation Exercise (2023)
 On March 23, 2023 a virtual meeting was organized to introduce the experimental results and modeling targets of each of the five target cases for the MaCFP-3 Workshop, including this pyrolysis model validation case. Presentation slides shared during the March 2023 meeting are available: [MaCFP-3 Virtual Presentation March 2023.pdf](https://github.com/MaCFP/matl-db/files/12388884/MaCFP-3.Virtual.Presentation.March.2023.pdf). A video recording of this presentation is also [available online](https://www.youtube.com/watch?v=bAFx0mYoyxw).
