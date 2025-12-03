@@ -2,7 +2,7 @@ Pyrolysis model calibration (i.e., material property determination) exercises ar
 
 This exercise involves two key components: 
 1. Experimentalists are asked to perform tests and share their measurement data to be made publicly available on the MaCFP GitHub Repository.
-2. Modelers are asked to calibrate material property sets using this data and perform simulations of material response to heating
+2. Modelers are asked to calibrate material property sets using this data and perform simulations of material response to heating.
 
 ### Experimentalists
 No single approach for model parameterization is suggested by this committee. In fact, a key objective of this workshop is to catalogue current approaches used to parameterize complex pyrolysis models. Thus, we encourage participating labs to follow their best practices so that we may meet to discuss only the similarities and differences of our approaches and their results (i.e., final parameterization) without explicitly requiring a final validation versus a given test. 
