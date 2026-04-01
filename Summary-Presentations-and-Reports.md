@@ -1,0 +1,3 @@
+Summary reports and presentation slides from virtual and in-person Condensed MaCFP Workshops are available on the matl-db releases page: https://github.com/MaCFP/matl-db/releases
+
+Additional reports, presentations, and guidelines for participation (including contents from the condensed-phase, gas-phase, and radiation heat transfer subgroups) are available on the macfp-db releases page: https://github.com/MaCFP/macfp-db/releases
