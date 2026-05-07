@@ -11,6 +11,6 @@ A complete summary of these measurement results is available on the releases pag
 Validation of PMMA pyrolysis models, including a recommended material property set, is discussed [here](https://github.com/MaCFP/matl-db/wiki/Pyrolysis-Model-Validation-%5BPMMA%5D).
 
 ### MaCFP-Wood
-Measurement data for Property Calibration of MaCFP-Woodis available on the [Wood/Calibration\_Data](https://github.com/MaCFP/matl-db/tree/master/Wood/Calibration_Data) page.
+Measurement data for Property Calibration of MaCFP-Wood is available on the [Wood/Calibration\_Data](https://github.com/MaCFP/matl-db/tree/master/Wood/Calibration_Data) page.
 
 A preliminary summary of experimental results submitted to the MaCFP-4 workshop is available online: [Preliminary_Summary_Exp_Results_Presentation.pdf](https://github.com/user-attachments/files/24949537/MaCFP-4.Virtual.Presentation.Jan.2026.pdf). This .pdf copy of presentation/summary slides, includes questions from meeting participants and organizer responses.
